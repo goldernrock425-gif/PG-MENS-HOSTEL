@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="Premium men's PG and hostel accommodation. Explore rooms, amenities and enquire today.">
+  <title>Sainaty's Stays | Premium Men's PG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="site-header" id="top">
+  <a class="brand" href="#top"><span class="brand-mark">S</span><span><b>SAINATY'S STAYS</b><small>MEN'S PG & HOSTEL</small></span></a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="nav"><a href="#rooms">Rooms</a><a href="#amenities">Amenities</a><a href="#about">About</a><a href="#location">Location</a><a class="nav-cta" href="#enquire">Book a visit <span>↗</span></a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-image"></div><div class="hero-shade"></div>
+  <div class="hero-content reveal">
+    <div class="eyebrow"><span></span> A BETTER WAY TO LIVE AWAY FROM HOME</div>
+    <h1>More than a stay.<br><em>A place to belong.</em></h1>
+    <p>Thoughtfully designed spaces, everyday comforts and a welcoming community — made for your next chapter.</p>
+    <div class="hero-actions"><a class="btn btn-gold" href="#enquire">Explore your stay <span>↗</span></a><a class="text-link" href="#rooms">Discover our rooms <span>↓</span></a></div>
+    <div class="hero-proof"><div class="proof-avatars"><i>✦</i><i>⌂</i><i>✓</i></div><span>Comfort, convenience<br><b>and peace of mind.</b></span></div>
+  </div>
+  <div class="hero-note"><span>01 / 03</span><span>YOUR SPACE. YOUR ROUTINE. YOUR HOME.</span></div>
+  <div class="hero-scroll">SCROLL TO EXPLORE <span>↓</span></div>
+</section>
+<section class="intro section" id="about"><div class="section-kicker">WELCOME TO SAINATY'S</div><div class="intro-grid"><h2 class="display reveal">A place that makes<br>every day feel <em>easier.</em></h2><div class="intro-copy reveal"><p>Finding the right place to stay changes everything. At Sainaty's Stays, we're creating a comfortable, convenient environment where you can focus on work, studies and the things that matter.</p><a class="under-link" href="#amenities">The Sainaty's experience <span>↗</span></a></div></div>
+<div class="stats"><div><b>01</b><span>Comfort-first<br>living</span></div><div><b>24/7</b><span>Support-minded<br>environment</span></div><div><b>100%</b><span>Designed around<br>your everyday</span></div></div></section>
+<section class="rooms section" id="rooms"><div class="section-head"><div><div class="section-kicker">FIND YOUR SPACE</div><h2 class="display">Rooms made for <em>real life.</em></h2></div><p>Choose a room that fits your routine, comfort and budget. Contact us for current availability.</p></div>
+<div class="room-grid" id="roomGrid">
+  <article class="room-card reveal"><div class="room-photo photo-one"><span class="photo-tag">POPULAR CHOICE</span></div><div class="room-info"><div><h3>Shared room</h3><span>Comfortable shared living</span></div><b class="price">Enquire for price</b></div><a href="#enquire" class="room-link">Ask about availability <span>↗</span></a></article>
+  <article class="room-card reveal"><div class="room-photo photo-two"></div><div class="room-info"><div><h3>Double sharing</h3><span>More room, more privacy</span></div><b class="price">Enquire for price</b></div><a href="#enquire" class="room-link">Ask about availability <span>↗</span></a></article>
+  <article class="room-card reveal"><div class="room-photo photo-three"></div><div class="room-info"><div><h3>Private room</h3><span>Your own personal space</span></div><b class="price">Enquire for price</b></div><a href="#enquire" class="room-link">Ask about availability <span>↗</span></a></article>
+</div></section>
+<section class="amenities section" id="amenities"><div class="amenity-top"><div class="section-kicker">THE LITTLE THINGS MATTER</div><h2 class="display">Everything you need.<br><em>Nothing you don't.</em></h2><p>Everyday essentials and thoughtful facilities that make settling in simple.</p></div><div class="amenity-grid">
+<div class="amenity"><span>✦</span><h3>Fully furnished</h3><p>Practical, comfortable spaces ready for you.</p></div><div class="amenity"><span>⌁</span><h3>Food options</h3><p>Convenient food arrangements for daily routines.</p></div><div class="amenity"><span>◷</span><h3>Helpful support</h3><p>A team to help with your stay-related needs.</p></div><div class="amenity"><span>⌂</span><h3>Comfortable common areas</h3><p>Space to relax, connect and unwind.</p></div><div class="amenity"><span>⌘</span><h3>Convenient location</h3><p>Stay connected to your everyday destinations.</p></div><div class="amenity"><span>✓</span><h3>Simple enquiries</h3><p>Reach out easily and arrange a property visit.</p></div>
+</div></section>
+<section class="quote-band"><div class="quote-mark">“</div><p>When you're away from home,<br>your stay should still feel like <em>home.</em></p><span>SAINATY'S STAYS — A PART OF SAINATY'S GROUP</span></section>
+<section class="location section" id="location"><div class="location-copy"><div class="section-kicker">COME FIND US</div><h2 class="display">Your next place<br>is <em>closer.</em></h2><p id="addressText">Add your complete hostel address in js/config.js to display it here.</p><a class="btn btn-dark" id="directionsLink" href="https://www.google.com/maps/search/?api=1&query=Chennai%2C%20Tamil%20Nadu" target="_blank" rel="noopener">Get directions <span>↗</span></a></div><div class="map-wrap"><iframe id="mapFrame" title="Hostel location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Chennai%2C%20Tamil%20Nadu&output=embed"></iframe><div class="map-label"><span>⌖</span><div><b>SAINATY'S STAYS</b><small>VISIT US</small></div></div></div></section>
+<section class="enquiry section" id="enquire"><div class="enquiry-left"><div class="section-kicker">LET'S GET YOU SETTLED</div><h2 class="display">Your room<br>could be <em>waiting.</em></h2><p>Tell us a little about what you're looking for. Our team will get back to you to discuss availability and arrange a visit.</p><div class="contact-line"><span>Prefer WhatsApp?</span><a id="whatsappInline" href="https://wa.me/" target="_blank" rel="noopener">Chat with our team ↗</a></div></div>
+<form class="enquiry-form" id="enquiryForm"><div class="form-title">Make an enquiry <span>We'll be in touch</span></div><label>Your name<input name="name" required placeholder="Enter your name" maxlength="80"></label><div class="form-row"><label>Phone number<input name="phone" required type="tel" placeholder="+91" maxlength="20"></label><label>Room preference<select name="room_type"><option value="">Select room</option><option>Shared room</option><option>Double sharing</option><option>Private room</option><option>Not sure yet</option></select></label></div><label>Message<textarea name="message" rows="3" placeholder="Move-in date, questions, etc."></textarea></label><button class="btn btn-gold submit-btn" type="submit">Send enquiry <span>↗</span></button><p class="form-status" id="formStatus" role="status"></p><small class="privacy-note">By submitting, you agree that we may contact you about your enquiry.</small></form></section>
+</main>
+<footer><a class="brand footer-brand" href="#top"><span class="brand-mark">S</span><span><b>SAINATY'S STAYS</b><small>MEN'S PG & HOSTEL</small></span></a><span>© <span id="year"></span> Sainaty's Stays. All rights reserved.</span><a href="admin.html">Admin login ↗</a></footer>
+<a class="whatsapp-float" id="whatsappFloat" href="https://wa.me/" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">☏<span>WhatsApp us</span></a>
+<script src="js/config.js"></script><script src="js/app.js"></script>
+</body></html>
